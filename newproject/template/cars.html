@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="{% url 'cars' %}" method="post" enctype="multipart/form-data">
+    {% csrf_token %}
+    <label for="">Brand: </label>
+    <input type="text"name="brand" id="brand"><br><br>
+    <label for="">model</label>
+    <input type="text"name="model" id="model"><br><br>
+    <label for="">year</label>
+    <input type="number" name="year" id="year">
+    <label for="">Image</label>
+    <input type="file" name="pic" id="pic">
+    <br>
+    <input type="submit">
+    
+    </form>
+
+{% for msg in messages %}
+{% if messages %}
+<script>alert("{{msg}}")</script>
+{% endif %}
+{% endfor %}
+    
+</body>
+</html>

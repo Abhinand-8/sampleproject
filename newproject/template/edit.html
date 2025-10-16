@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    {% for v in b %}
+    <form action="{% url 'editcar' v.id %}" method="post">
+    {% csrf_token %}
+    <label for="">Brand: </label>
+    <input type="text"name="brand" value="{{v.brand}}"><br><br>
+    <label for="">model</label>
+    <input type="text"name="model" value="{{v.model}}"><br><br>
+    <label for="">year</label>
+    <input type="number" name="year" value="{{v.year}}">
+    <input type="submit" value="update">
+    </form>
+    {% endfor %}
+</body>
+</html>

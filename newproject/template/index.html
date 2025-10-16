@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="{% url 'register' %}" method="post">
+        {% csrf_token %}
+        <label for="">name</label>
+        <input type="text" name="name" id="name"><br><br>
+        <label for="">age</label>
+        <input type="text" name="age" id="age"><br><br>
+        <label for="">phone number</label>
+        <input type="number" name="ph_no" id="ph_no"><br><br>
+        <input type="submit">
+
+    </form>
+    {{d}}
+
+    <a href="{% url 'school' %}">click</a>
+    <a href="{% url 'cars' %}">cars</a>
+    <a href="{% url 'viewcars' %}">view</a>
+    <a href="{% url 'testlog' %}">drop
+    </a>
+
+</body>
+</html>
